@@ -47,4 +47,12 @@ Ik ben begonnen met adhd medicatie en werk met korte pauzes tussendoor. Ook ben 
 
 ### Wat wil ik hier nog aan doen?
 Ik ben hulp van buitenaf aan het zoeken zodat ik hier beter mee kan leren omgaan en er tools voor krijg. Ook helpen de herinneringen en het plannen, zzodat ik mijn hoofd ermee ontlast. Ook ben ik op zoek naar betere medicatie zodat ik mijn concentratie kan optimaliseren zover dat kan.
+
 ## Div gebruik
+Ik heb het gebruik van divs opgegeven omdat ik teveel divs gebruikte en dit was niet goed voor mijn semantiek.
+
+### Wat heb ik hier aan gedaan?
+Ik ben erg bewist bezig met het kijken wat een element precies is en doet, door dit te doen gebruik ik veel minder divs en is mijn semantiek een stuk beter!
+
+### Wat wil ik hier nog aan doen?
+Veel oefenen en vooral veel feedback vragen op mijn semantiek, zo leer ik er extra veel van.
